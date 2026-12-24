@@ -2,7 +2,7 @@ FROM debian:12-slim
 
 # ===== TON COMPTE SSH (modifie ici) =====
 ENV SSH_USER="jonathan"
-ENV SSH_PASSWORD="habumugisha2010"
+ENV SSH_PASSWORD=""
 # ========================================
 
 RUN apt-get update && \

@@ -10,10 +10,9 @@ ssh-keygen -A
 mkdir -p /run/sshd
 
 cat > /etc/ssh/banner.txt <<'MSG'
-<h2><font color="#00FF00">JONATHAN VPN</font></h2>
-<p><b>Connexion réussie ✅</b></p>
-<p><i>Bonne navigation !</i></p>
-<font color="#FFA500">Serveur : GCP</font><br>
+JONATHAN VPN
+Connexion réussie
+Bonne navigation !
 MSG
 
 cat > /etc/ssh/sshd_config.d/app.conf <<CONF

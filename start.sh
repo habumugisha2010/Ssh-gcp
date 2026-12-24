@@ -10,12 +10,11 @@ ssh-keygen -A
 mkdir -p /run/sshd
 
 cat > /etc/ssh/banner.txt <<'MSG'
-# ▼▼▼ ÉCRIS TON MESSAGE ICI ▼▼▼
-<h3>Bienvenue sur JONATHAN VPN</h3>
-<p>JONATHAN_GCP TEST</p>
-# ▲▲▲ FIN DU MESSAGE ▲▲▲
+<h2><font color="#00FF00">JONATHAN VPN</font></h2>
+<p><b>Connexion réussie ✅</b></p>
+<p><i>Bonne navigation !</i></p>
+<font color="#FFA500">Serveur : GCP</font><br>
 MSG
-sed -i '/^# [▼▲]/d' /etc/ssh/banner.txt
 
 cat > /etc/ssh/sshd_config.d/app.conf <<CONF
 Port 2022
